@@ -10,6 +10,7 @@ Este repositório acomoda projetos desenvolvidos em Python, exemplos e como usar
 | [POO](https://github.com/marcospontoexe/Python/tree/main/POO) | Material didático e exercícios do curso [Python POO: Programação Orientada a Objetos](https://www.youtube.com/watch?v=Mim6nnkdOto&list=PLHz_AreHm4dn_RXXoa3Ameh77f95Hgwv3) do Curso em Vídeo. |
 | [MT5](https://github.com/marcospontoexe/Python/tree/main/MT5) | Material didático e exercícios do curso [Python e MetaTrader5 - MQL5](https://www.youtube.com/watch?v=RRj2wqtf-tY&list=PLNJN8eyDzxuMmVeyllbZYC1SJBkRHXq0c): coleta de ativos, ticks, candles e preços em tempo real. |
 | [Pandas](https://github.com/marcospontoexe/Python/tree/main/Pandas) | Exercícios com a biblioteca pandas: criação, leitura, exploração, filtragem e agrupamento de DataFrames. |
+| [Pandas_BR](https://github.com/marcospontoexe/Python/tree/main/Pandas_BR) | Notebooks Jupyter e bases de dados do curso gratuito de Pandas do canal Zurubabel no YouTube, vindos do repositório [Zurubabel/Pandas_BR](https://github.com/Zurubabel/Pandas_BR): estruturas de dados, indexação e seleção, arquivos e análise exploratória de uma base de aluguéis. Veja [Curso de Pandas do Zurubabel](#curso-de-pandas-do-zurubabel). |
 | [Pandas e e-mail](https://github.com/marcospontoexe/Python/tree/main/Pandas%20e%20e-mail) | Exercício com pandas e win32com: relatório de faturamento por loja enviado por e-mail pelo Outlook. |
 | [tkinter](https://github.com/marcospontoexe/Python/tree/main/tkinter) | Exercícios com a biblioteca tkinter: gerenciadores de layout, widgets e eventos. |
 
@@ -317,12 +318,37 @@ Ocabeçalho da tabela é chamado de *features*, *atributo* ou *variável*.
 
 DataFrames e Series são muito semelhantes, pois muitas operações podem ser feitas com uma ou com a outra (e.g., preencher valores nulos, calcular a média).
 
+O repositório tem dois conjuntos de material sobre pandas: os exercícios da pasta [Pandas](https://github.com/marcospontoexe/Python/tree/main/Pandas), em scripts Python, e o curso da pasta [Pandas_BR](https://github.com/marcospontoexe/Python/tree/main/Pandas_BR), em notebooks Jupyter.
+
+### Exercícios com pandas
 * [Criando Dataframes](https://github.com/marcospontoexe/Python/tree/main/Pandas/01-gerando%20arquivos): Veja alguns exemplos para criação de um dataframe. Veja também como inserir e apagar *séries* e *registros*, e salvar o dataframe como um arquivo ".CSV" ou ".XLSX".
 * [Abrindo um dataframe](https://github.com/marcospontoexe/Python/tree/main/Pandas/02-abrir_arquivos): Veja como gerar um dataframe a partir de um arquivo ".CSV" ou ".XLSX", e ver a quantidade de *séries* com o metodo `shape`, *registros*, dados contidos no dataframe e seus tipos com os métodos `size` e `info()`. 
 * [Explorando o dataframe](https://github.com/marcospontoexe/Python/tree/main/Pandas/03-explorando%20o%20arquivo): Veja como usar alguns métodos para análise dos dados, como `value_counts()`, `unique()`, `isnull()`, `loc()`, `iloc()`, `isnull()`. Veja também alguns métodos para conversão de dataframe; `to_datetime()`, `to_numeric()`.
 * [Manipulando dados](https://github.com/marcospontoexe/Python/tree/main/Pandas/04-manipulando%20valores): Veja como manipular dados.
 * [filtrando valores](https://github.com/marcospontoexe/Python/tree/main/Pandas/05-filtrando%20valores): O `filter()` permite realizar busca mais avançada.
 * [Agrupamento de dados](https://github.com/marcospontoexe/Python/tree/main/Pandas/06-agrupamento): Faça um agrupamento de dados do o método `groupby()`, ou usando funções de agrupamento; `sum()`, `mean()`, `max()`, `min()`, `describe()`...
+
+### Curso de Pandas do Zurubabel
+A pasta [Pandas_BR](https://github.com/marcospontoexe/Python/tree/main/Pandas_BR) reúne os notebooks e as bases de dados do curso gratuito de Pandas do canal Zurubabel no YouTube. O material é do autor do curso e veio do repositório [Zurubabel/Pandas_BR](https://github.com/Zurubabel/Pandas_BR). O [índice do curso](https://github.com/marcospontoexe/Python/blob/main/Pandas_BR/README.md) tem o link do vídeo e um resumo de cada aula.
+
+Cada parte tem uma pasta por aula, com o notebook (`.ipynb`) e os arquivos de dados usados só naquela aula.
+
+| Parte | Aulas | Conteúdo |
+|---|---|---|
+| [Parte 1 - Introdução a estrutura de dados](https://github.com/marcospontoexe/Python/tree/main/Pandas_BR/Parte%201%20-%20Introdu%C3%A7%C3%A3o%20a%20estrutura%20de%20dados) | 1.1 a 1.12 | O que é o pandas; abrir arquivos CSV no Jupyter com `os` e `pathlib`; `Series` e `DataFrame`; renomear colunas com `rename` e `columns`; adicionar colunas com `assign` e `lambda`. |
+| [Parte 2 - Indexação e Seleção](https://github.com/marcospontoexe/Python/tree/main/Pandas_BR/Parte%202%20-%20Indexa%C3%A7%C3%A3o%20e%20Sele%C3%A7%C3%A3o) | 2.1 a 2.4 | Índice e atributos, seletores `loc` e `iloc`, seleção booleana, `head` e `sample`. |
+| [Parte 3 - Arquivos e Conexões](https://github.com/marcospontoexe/Python/tree/main/Pandas_BR/Parte%203%20-%20Arquivos%20e%20Conex%C3%B5es) | 3.1 a 3.3 | Caminhos relativos e absolutos com `os`, `pathlib` e `sys.path`; `read_csv`, `to_csv`, `read_excel` e `to_excel`. |
+| [Parte 4 - Iniciando a Análise Exploratória de Dados](https://github.com/marcospontoexe/Python/tree/main/Pandas_BR/Parte%204%20-%20Iniciando%20a%20An%C3%A1lise%20Explorat%C3%B3ria%20de%20Dados) | 4.1 a 4.3 | Primeira análise da base, dicionário de dados, tipos de dados e consumo de memória. |
+| [Parte 5 - Análise Exploratória de Dados](https://github.com/marcospontoexe/Python/tree/main/Pandas_BR/Parte%205%20-%20An%C3%A1lise%20Explorat%C3%B3ria%20de%20Dados) | 5.1 a 5.4 | Análise exploratória da base de aluguéis; correção da coluna `floor` e dos valores monetários com `applymap`. |
+| [Parte 0 - Vídeos Antigos](https://github.com/marcospontoexe/Python/tree/main/Pandas_BR/Parte%200%20-%20V%C3%ADdeos%20Antigos) | 0.1 a 0.10 | Vídeos de 2019: `read_csv`, `read_excel`, leitura do SQL Server, seleção com `loc` e `iloc`, `sort_values`, `filter`, operadores lógicos, `isin` e `groupby`. |
+
+**Base de dados:** as partes 1 a 5 usam a base de imóveis para alugar no Brasil, do Kaggle, que fica em [bases/alugueis](https://github.com/marcospontoexe/Python/tree/main/Pandas_BR/bases/alugueis). As aulas carregam o `houses_to_rent.csv`, com 6.080 imóveis. Nele, os valores em dinheiro vêm como texto (`R$1,234`) e a coluna `floor` tem `-` em vez de número; a parte 5 corrige essas colunas. O `houses_to_rent_v2.csv`, com 10.692 imóveis e o nome das cidades, já traz os valores em formato numérico.
+
+**Para executar:** os notebooks foram escritos com Python 3.8 e pandas 1.x. A função `importar_base()`, de [funcoes_curso/funcoes.py](https://github.com/marcospontoexe/Python/blob/main/Pandas_BR/funcoes_curso/funcoes.py), abre os arquivos de `bases/alugueis` e só funciona no Windows, com o notebook rodando na pasta da própria aula. Com versões recentes das bibliotecas, algumas aulas precisam de ajustes:
+* As aulas das partes 4 e 5 importam `importar_base` de uma pasta do computador do autor (`D:\videos\Pandas\arquivos\funcoes_curso`). Troque pela forma relativa das aulas 1.10 a 1.12 e 2.4: `sys.path.append("../../")` e depois `from funcoes_curso.funcoes import importar_base`.
+* `DataFrame.append` (aulas 1.10 e 1.11) foi removido no pandas 2: use `pd.concat`. `DataFrame.applymap` (aula 5.4) foi removido no pandas 3: use `DataFrame.map`. `np.object` (aula 4.1) não existe mais no NumPy: use `object`.
+* `read_excel` e `to_excel` precisam do pacote `openpyxl`. A aula 0.3 precisa de um SQL Server e do pacote `pyodbc`.
+* Alguns erros salvos nos notebooks fazem parte da aula: o `TypeError` da aula 1.10 é um desafio deixado para quem assiste, e os `ModuleNotFoundError` da aula 3.2 mostram como o `sys.path` funciona.
 
 ## Win32com
 O win32com é uma biblioteca que fornece acesso a muitas funcionalidades do Windows através da tecnologia COM (Component Object Model). Permite interagir com aplicativos Windows e manipular arquivos do sistema, para controlar aplicativos e processos.
