@@ -1,10 +1,20 @@
 # Pandas em Português
 
-> Este material é do curso gratuito de Pandas do canal Zurubabel no YouTube e veio do repositório [Zurubabel/Pandas_BR](https://github.com/Zurubabel/Pandas_BR). O texto abaixo é o índice original do curso, escrito pelo autor. Um resumo das partes e as dicas para rodar os notebooks com versões recentes do pandas estão na seção [Curso de Pandas do Zurubabel](https://github.com/marcospontoexe/Python#curso-de-pandas-do-zurubabel) do README principal.
+> Este material é do curso gratuito de pandas do canal Zurubabel no YouTube e veio do repositório [Zurubabel/Pandas_BR](https://github.com/Zurubabel/Pandas_BR). Esta nota e a seção "Índice" foram acrescentadas aqui. O resto do texto é o índice original do curso, escrito pelo autor, com o link e um resumo de cada vídeo; os notebooks de cada aula ficam nas pastas `Parte N - <tema>`. A seção [Curso de Pandas do Zurubabel](https://github.com/marcospontoexe/Python#curso-de-pandas-do-zurubabel) do README principal resume as partes, descreve a base de dados e explica como rodar os notebooks com versões recentes do pandas.
 
 Olar, personas! Mais um curso para vocês. Agora vou falar sobre Pandas, a biblioteca de python para seleção e tratamento de dados.
 
 Manual do Pandas - [https://pandas.pydata.org/docs/user_guide/10min.html](https://pandas.pydata.org/docs/user_guide/10min.html)
+
+## Índice
+
+- [Vídeos 2020](#vídeos-2020)
+- [Parte 1 - Intodução a estrutura de dados](#parte-1---intodução-a-estrutura-de-dados)
+- [Parte 2 - Indexação e Seleção](#parte-2---indexação-e-seleção)
+- [Parte 3 - Arquivos e Conexões](#parte-3---arquivos-e-conexões)
+- [Parte 4 - Iniciando a análise de dados](#parte-4---iniciando-a-análise-de-dados)
+- [Parte 5 - Análise exploratória de dados com Pandas](#parte-5---análise-exploratória-de-dados-com-pandas)
+- [Vídeos antigos](#vídeos-antigos)
 
 ## Vídeos 2020
 
